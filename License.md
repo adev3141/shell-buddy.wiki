@@ -1,0 +1,1 @@
+ShellBuddy is distributed under the MIT License. See the [License](https://github.com/alihassanoo/shell-buddy/blob/main/License.txt) file for more details.
