@@ -2,7 +2,9 @@ Here's how to use ShellBuddy to execute common shell commands, access help, and 
 
 ### Basic Commands
 
-> buddy <your-query-here>
+> buddy your-query-here
+
 > buddy help
+
 > buddy display all commands
 
