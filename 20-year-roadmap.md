@@ -1,6 +1,6 @@
 ---
-title: "ShellBuddy: 20-Year Technical Roadmap to the Ultimate AI Assistant for Developers"
-date: 2024-11-22
+ShellBuddy: 20-Year Technical Roadmap to the Ultimate AI Assistant for Developers
+2024-11-22
 ---
 
 # ShellBuddy: 20-Year Technical Roadmap to the Ultimate AI Assistant for Developers
